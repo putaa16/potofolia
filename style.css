@@ -1,0 +1,75 @@
+
+.body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.jumbotron h1
+{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 20px;
+}
+.bg-dark{
+    background-color: #0da1fdff !important;
+}
+.rounded-circle{
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #2009f5ff;
+}
+.rounded-circle.imgthumbnail{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #606466ff;
+    transition: transform 0.5s ease;
+    animation: float 3s ease-in-out infinite;
+}
+
+    .rounded-circle.imgthumbnail:hover {
+     transform: scale(1.05);
+    }
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-8px);
+        }
+    }
+
+#projects .col-md-4  {
+    display: flex;
+}
+#projects .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+#projects .card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Atur ukuran Section-Section */
+#home{
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+#gallery{
+    padding-top: 3rem;
+    padding-bottom: 6rem;
+}
+#projects{
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+#about{
+    padding-top: 3rem;
+    padding-bottom: 9.5rem;
+}
+#contact{
+    padding-top: 3rem;
+    padding-bottom: 0;
+}
